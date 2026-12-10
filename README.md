@@ -23,6 +23,7 @@ applies to **every** version of the package on **every** machine.
 | `media-gfx/blender-5.2.3` | `wm-app-icon-slotted.patch` | Use the slotted icon name (`blender-5.2.svg`) |
 | `media-gfx/blender-5.3.1` | `eigen34-svd-api.patch` | Build against Eigen 3.4 (`jacobiSvd` API) |
 | `media-gfx/blender-5.3.1` | `wm-app-icon-slotted.patch` | Use the slotted icon name (`blender-5.3.svg`) |
+| `media-gfx/blender-5.3.1` | `manifold4-meshgl-tolerance.patch` | Build against manifold 4 (`MeshGL::tolerance` removed; only used in a debug dump) |
 | `media-libs/libcaca` | `glut.patch` | Link `-lGL` in the GLUT configure checks |
 | `media-sound/milkytracker` | `rtmidi-6.1-namespace.patch` | Forward-declare `RtMidiIn` inside `rt::midi` (rtmidi >= 6.1) |
 | `media-video/ffmpeg` | `ffmpeg-4.4.3-opencl-parallel-gmake-fix.patch` | OpenCL parallel make fix (Gentoo bug #782553) |
